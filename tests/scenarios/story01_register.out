@@ -1,0 +1,62 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> 
+Password:
+> password123
+Username is required
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> 
+Password is required
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> short
+Password must be at least 8 characters
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+>   ali  
+Password:
+> 12345678
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Username is already taken
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 0
+Goodbye

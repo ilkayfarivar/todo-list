@@ -1,0 +1,176 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> ali
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+>    
+List name must be 1 to 40 characters
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+List name must be 1 to 40 characters
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+List created (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+>   Home  
+List created (ID 2)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Home
+You already have a list with this name
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 10
+Logged out
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> sara
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> sara
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Home
+List created (ID 3)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 0
+Goodbye

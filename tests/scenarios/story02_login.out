@@ -1,0 +1,81 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> ali
+Password:
+> wrongpass1
+Invalid username or password
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> nobody
+Password:
+> password123
+Invalid username or password
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> 
+Password:
+> 
+Invalid username or password
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> bob
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+>  ali 
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 0
+Goodbye
