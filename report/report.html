@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>گزارش میان‌ترم عملی</title>
+<style>
+@font-face{font-family:V;src:url(fonts/Vazirmatn-Regular.ttf)}
+@font-face{font-family:V;font-weight:bold;src:url(fonts/Vazirmatn-Bold.ttf)}
+@page{size:A4;margin:18mm 15mm}
+@page wide{size:A4 landscape;margin:10mm}
+body{font-family:V,Tahoma,sans-serif;font-size:11pt;line-height:1.85;margin:0}
+h1{font-size:19pt;text-align:center} h2{font-size:14pt;border-bottom:1px solid #999;margin-top:22px} h3{font-size:12pt}
+h2,h3{break-after:avoid}
+table{border-collapse:collapse;width:100%;font-size:9.5pt} th,td{border:1px solid #aaa;padding:3px 6px;text-align:right;vertical-align:top} th{background:#eee} tr{break-inside:avoid}
+code{direction:ltr;unicode-bidi:isolate;font-family:"DejaVu Sans Mono",Consolas,monospace;font-size:.85em}
+figure{margin:10px 0;text-align:center;break-inside:avoid} img{max-width:100%;max-height:225mm} figcaption{font-size:9pt;color:#444}
+.wide{page:wide;break-before:page;break-after:page} .wide img{width:100%;max-height:170mm;object-fit:contain}
+.cover{text-align:center;break-after:page;padding-top:45mm}
+</style></head><body>
+<div class="cover">
+<p>دانشگاه صنعتی امیرکبیر<br>دانشکده ریاضی و علوم کامپیوتر</p>
+<p>درس اصول طراحی نرم‌افزار<br>استاد درس: دکتر هانیه فلاح<br>سرتدریسیار: امیرمحمد ذاکر</p>
+<h1>میان‌ترم عملی فردی<br>مدیریت کارهای روزانه</h1>
+<p><b>ایلکای فریور</b><br>شماره دانشجویی: ۴۰۳۱۳۴۲۷</p>
+<p>لینک مخزن:<br><!-- REPOSITORY LINK: replace it on the next line -->
+<code>https://github.com/YOUR-USERNAME/todo-list</code></p>
+</div>
+
+<h2>۱. معرفی</h2>
+<p>برنامه یک مدیر کارهای روزانه با رابط خط فرمان است که با جاوا نوشته شده و داده‌ها را در حافظه نگه می‌دارد. هر کاربر پس از ثبت‌نام و ورود، فهرست‌ها و کارهای خودش را مدیریت می‌کند. پیام‌های برنامه و نمودارها انگلیسی‌اند؛ پیام‌های «مورد یافت نشد» و «بدون مهلت» صورت‌مسئله به ترتیب <code>Item not found</code> و <code>No deadline</code> هستند.</p>
+
+<h2>۲. طراحی دامنه</h2>
+<h3>داستان‌های دامنه (مسیر اصلی)</h3>
+<figure class=""><img src="../diagrams/01-story-account.svg" alt="01-story-account"><figcaption>حساب کاربری (داستان‌های ۱ تا ۳)</figcaption></figure><figure class=""><img src="../diagrams/02-story-lists.svg" alt="02-story-lists"><figcaption>فهرست‌ها (داستان‌های ۴ تا ۶)</figcaption></figure><figure class=""><img src="../diagrams/03-story-tasks.svg" alt="03-story-tasks"><figcaption>افزودن، مشاهده و ویرایش کار (داستان‌های ۷ تا ۹)</figcaption></figure><figure class=""><img src="../diagrams/04-story-follow-up.svg" alt="04-story-follow-up"><figcaption>پیگیری کارها (داستان‌های ۱۰ تا ۱۲)</figcaption></figure>
+<h3>مسیرهای جایگزین</h3>
+<figure class=""><img src="../diagrams/05-alt-account.svg" alt="05-alt-account"><figcaption>خطاهای حساب کاربری</figcaption></figure><figure class=""><img src="../diagrams/06-alt-lists.svg" alt="06-alt-lists"><figcaption>خطاهای فهرست‌ها</figcaption></figure><figure class=""><img src="../diagrams/07-alt-tasks.svg" alt="07-alt-tasks"><figcaption>خطاهای افزودن و ویرایش</figcaption></figure><figure class=""><img src="../diagrams/08-alt-follow-up.svg" alt="08-alt-follow-up"><figcaption>مسیرهای جایگزین پیگیری</figcaption></figure>
+<h3>مدل دامنه</h3>
+<figure class=""><img src="../diagrams/09-domain-model.svg" alt="09-domain-model"><figcaption>موجودیت‌ها، اشیای مقداری، روابط، تعدد، فیلدها و امضای متدها</figcaption></figure>
+<p>موجودیت‌ها <code>User</code>، <code>TaskList</code> و <code>Task</code> هستند که با شناسه متمایز می‌شوند. <code>Username</code>، <code>PasswordHash</code>، <code>ListName</code>، <code>TaskTitle</code>، <code>Deadline</code>، <code>Priority</code> و <code>TaskStatus</code> اشیای مقداری‌اند. هر کاربر صفر یا چند فهرست دارد، هر فهرست صفر یا چند کار، و هر کار صفر یا یک مهلت.</p>
+
+<h2>۳. پیاده‌سازی اولیه</h2>
+<p>نسخه‌ی اولیه چهار بخش جدا داشت: <code>model</code>، <code>service</code> (یک کلاس <code>TodoService</code> با داده‌ها در <code>Map</code>)، <code>ui</code> و <code>app</code>. ضعف‌های آن: <code>TodoService</code> چند مسئولیت داشت (حساب، فهرست، کار، هش، اعتبارسنجی و ذخیره‌سازی)، به ساختار داده‌ی مشخص وابسته بود، و افزودن هر قابلیت نیازمند تغییر <code>switch</code> رابط کاربری بود.</p>
+
+<h2>۴. بازطراحی و معماری لایه‌ای</h2>
+<p>لایه‌ها: <code>cli</code> ← <code>service</code> ← واسط‌های <code>repository</code>؛ لایه‌ی <code>domain</code> قواعد کسب‌وکار را نگه می‌دارد و <code>app.Main</code> تنها جایی است که پیاده‌سازی‌های مشخص را می‌سازد. <code>cli</code> هیچ دسترسی‌ای به مخزن ندارد.</p>
+<h3>اصول SOLID</h3>
+<table><tr><th>اصل</th><th>نحوه‌ی رعایت</th></tr><tr><td>تک‌مسئولیتی (SRP)</td><td>حساب در <code>AuthService</code>، فهرست در <code>TaskListService</code>، کار در <code>TaskService</code>، عقب‌افتاده‌ها در <code>OverdueService</code>، مالکیت در <code>AccessGuard</code> و هش در <code>Pbkdf2PasswordHasher</code>.</td></tr><tr><td>باز/بسته (OCP)</td><td>گزینه‌ی جدید منو یک پیاده‌سازی تازه از <code>Command</code> است و حلقه‌ی <code>Menu</code> تغییر نمی‌کند (فقط در <code>Main</code> ثبت می‌شود).</td></tr><tr><td>جایگزینی لیسکوف (LSP)</td><td>هر پیاده‌سازی مخزن که قرارداد را رعایت کند جایگزین نسخه‌ی حافظه‌ای می‌شود؛ تست‌ها <code>FailingTaskRepository</code> را به همین شکل تزریق می‌کنند.</td></tr><tr><td>تفکیک واسط‌ها (ISP)</td><td>سه واسط کوچک مخزن، و واسط‌های جدای <code>PasswordHasher</code> و <code>Command</code>.</td></tr><tr><td>وارونگی وابستگی (DIP)</td><td>سرویس‌ها مخزن‌ها را از طریق سازنده و با نوع واسط دریافت می‌کنند.</td></tr></table>
+<h3>مسئولیت هر داستان کاربری</h3>
+<table><tr><th>داستان</th><th>CLI</th><th>سرویس</th><th>مخزن</th></tr><tr><td>1. ثبت‌نام</td><td><code>RegisterCommand</code></td><td><code>AuthService.register</code></td><td><span dir="ltr">UserRepository: findByUsername, nextId, save</span></td></tr><tr><td>2. ورود</td><td><code>LoginCommand</code></td><td><code>AuthService.login</code></td><td><span dir="ltr">UserRepository: findByUsername</span></td></tr><tr><td>3. خروج</td><td><code>LogoutCommand</code></td><td><code>AuthService.logout</code></td><td><span dir="ltr">—</span></td></tr><tr><td>4. ایجاد فهرست</td><td><code>CreateListCommand</code></td><td><code>TaskListService.create</code></td><td><span dir="ltr">TaskListRepository: findByOwner, nextId, save</span></td></tr><tr><td>5. مشاهده‌ی فهرست‌ها</td><td><code>ViewListsCommand</code></td><td><code>TaskListService.summaries</code></td><td><span dir="ltr">TaskListRepository: findByOwner<br>TaskRepository: findByList</span></td></tr><tr><td>6. حذف فهرست</td><td><code>DeleteListCommand</code></td><td><code>TaskListService.delete</code></td><td><span dir="ltr">TaskListRepository: findById, deleteById<br>TaskRepository: findByList</span></td></tr><tr><td>7. افزودن کار</td><td><code>AddTaskCommand</code></td><td><code>TaskService.add</code></td><td><span dir="ltr">TaskListRepository: findById<br>TaskRepository: nextId, save</span></td></tr><tr><td>8. مشاهده‌ی کارها</td><td><code>ViewTasksCommand</code></td><td><code>TaskService.tasksOf</code></td><td><span dir="ltr">TaskListRepository: findById<br>TaskRepository: findByList</span></td></tr><tr><td>9. ویرایش کار</td><td><code>EditTaskCommand</code></td><td><code>TaskService.edit</code></td><td><span dir="ltr">TaskRepository: findById, save<br>TaskListRepository: findById</span></td></tr><tr><td>10. تغییر وضعیت</td><td><code>ChangeStatusCommand</code></td><td><code>TaskService.changeStatus</code></td><td><span dir="ltr">TaskRepository: findById, save<br>TaskListRepository: findById</span></td></tr><tr><td>11. حذف کار</td><td><code>DeleteTaskCommand</code></td><td><code>TaskService.delete</code></td><td><span dir="ltr">TaskRepository: findById, deleteById<br>TaskListRepository: findById</span></td></tr><tr><td>12. کارهای عقب‌افتاده</td><td><code>ViewOverdueCommand</code></td><td><code>OverdueService.overdueTasks</code></td><td><span dir="ltr">TaskListRepository: findByOwner<br>TaskRepository: findByList</span></td></tr></table>
+<h3>قرارداد مخزن‌ها</h3>
+<p>متن کامل قرارداد به صورت Javadoc بالای هر متد در پوشه‌ی <code>repository</code> آمده است.</p>
+<table><tr><th>متد</th><th>نتیجه‌ی عادی</th><th>نبودن داده</th><th>خطای دسترسی</th></tr><tr><td><code>nextId()</code></td><td>شناسه‌ی یکتای جدید</td><td>—</td><td><code>DataAccessException</code></td></tr><tr><td><code>save(x)</code></td><td>درج یا جایگزینی بر اساس شناسه</td><td>—</td><td><code>DataAccessException</code>؛ داده بدون تغییر</td></tr><tr><td><code>findById / findByUsername</code></td><td><code>Optional</code> دارای مقدار</td><td><code>Optional.empty()</code></td><td><code>DataAccessException</code></td></tr><tr><td><code>findByOwner / findByList</code></td><td>فهرست مرتب بر اساس شناسه</td><td>فهرست خالی، هرگز null</td><td><code>DataAccessException</code></td></tr><tr><td><code>deleteById(id)</code></td><td>حذف</td><td>بی‌اثر</td><td><code>DataAccessException</code>؛ داده بدون تغییر</td></tr></table>
+
+<h2>۵. تصمیم‌های طراحی</h2>
+<ul>
+<li>کلاس‌های دامنه تغییرناپذیرند (<code>record</code>)؛ تغییر فقط با <code>save</code> ثبت می‌شود، پس عملیات ردشده داده‌ای را عوض نمی‌کند.</li>
+<li>در ویرایش، همه‌ی مقادیر پیش از تنها <code>save</code> اعتبارسنجی می‌شوند. ورودی خالی یعنی حفظ مقدار قبلی و <code>-</code> یعنی حذف مهلت.</li>
+<li>مهلت قبلیِ گذشته هنگام ویرایش سایر فیلدها حفظ می‌شود؛ قاعده‌ی «از امروز به بعد» فقط برای مقدار جدید است.</li>
+<li>تاریخ امروز از <code>Clock</code> تزریق می‌شود تا کارهای عقب‌افتاده قابل آزمون باشند.</li>
+<li>رمز عبور با PBKDF2-HMAC-SHA256، نمک تصادفی و ۶۵۵۳۶ تکرار هش می‌شود. ورودی رمز در ترمینال پنهان نمی‌شود.</li>
+<li>نام کاربری و نام فهرست به کوچکی و بزرگی حروف حساس‌اند.</li>
+<li>شناسه‌ی ناموجود، غیرعددی یا متعلق به دیگری پاسخ یکسان <code>Item not found</code> دارد.</li>
+</ul>
+
+<h2>۶. نمودارهای UML</h2>
+<figure class="wide"><img src="../diagrams/10-class.svg" alt="10-class"><figcaption>نمودار کلاس کد نهایی (برای خواندن جزئیات بزرگ‌نمایی کنید)</figcaption></figure>
+<figure class=""><img src="../diagrams/11-object.svg" alt="11-object"><figcaption>نمودار شیء</figcaption></figure><figure class=""><img src="../diagrams/12-activity-edit-task.svg" alt="12-activity-edit-task"><figcaption>نمودار فعالیت: ویرایش کار</figcaption></figure><figure class=""><img src="../diagrams/13-activity-delete-task.svg" alt="13-activity-delete-task"><figcaption>نمودار فعالیت: حذف کار</figcaption></figure><figure class=""><img src="../diagrams/14-component.svg" alt="14-component"><figcaption>نمودار کامپوننت</figcaption></figure><figure class=""><img src="../diagrams/15-deployment.svg" alt="15-deployment"><figcaption>نمودار استقرار</figcaption></figure><figure class=""><img src="../diagrams/16-sequence-add-task.svg" alt="16-sequence-add-task"><figcaption>نمودار توالی (امتیازی): افزودن کار</figcaption></figure>
+
+<h2>۷. بررسی رفتار پیش و پس از بازطراحی</h2>
+<p>برای هر داستان یک سناریوی ورودی نوشته شد و خروجی کامل نسخه‌ی اولیه ثبت شد. سپس همان ورودی‌ها روی نسخه‌ی نهایی اجرا و خروجی‌ها سطر به سطر مقایسه شدند. سناریوی <code>story12_ownership</code> محدودیت مشترک مالکیت را نیز می‌سنجد. هر ۱۳ سناریو یکسان بودند.</p>
+<table><tr><th>داستان</th><th>سناریو</th><th>موارد بررسی‌شده</th><th>نتیجه</th></tr><tr><td>1. ثبت‌نام</td><td><code>story01_register</code></td><td>نام خالی، رمز خالی و کوتاه، رمز ۸ نویسه‌ای، نام تکراری با فاصله</td><td>یکسان</td></tr><tr><td>2. ورود</td><td><code>story02_login</code></td><td>رمز غلط، کاربر ناموجود، ورودی خالی، ورود موفق</td><td>یکسان</td></tr><tr><td>3. خروج</td><td><code>story03_logout</code></td><td>پس از خروج، عملیات در دسترس نیست</td><td>یکسان</td></tr><tr><td>4. ایجاد فهرست</td><td><code>story04_create_list</code></td><td>نام خالی، ۴۱ و ۴۰ نویسه، تکراری، نام یکسان برای دو کاربر</td><td>یکسان</td></tr><tr><td>5. مشاهده‌ی فهرست‌ها</td><td><code>story05_view_lists</code></td><td>بدون فهرست، فهرست خالی با صفر، شمارش کارهای باقی‌مانده</td><td>یکسان</td></tr><tr><td>6. حذف فهرست</td><td><code>story06_delete_list</code></td><td>شناسه‌ی نامعتبر، فهرست دارای کار انجام‌شده، فهرست خالی</td><td>یکسان</td></tr><tr><td>7. افزودن کار</td><td><code>story07_add_task</code></td><td>مرز طول عنوان، اولویت نامعتبر، تاریخ نامعتبر و گذشته، امروز، عنوان تکراری</td><td>یکسان</td></tr><tr><td>8. مشاهده‌ی کارها</td><td><code>story08_view_tasks</code></td><td>فهرست خالی، بدون مهلت، فهرست کاربر دیگر</td><td>یکسان</td></tr><tr><td>9. ویرایش کار</td><td><code>story09_edit_task</code></td><td>ویرایش اتمیک، حفظ مقادیر، حذف مهلت، کار انجام‌شده</td><td>یکسان</td></tr><tr><td>10. تغییر وضعیت</td><td><code>story10_status</code></td><td>وضعیت تکراری و نامعتبر، به‌روز شدن شمارش</td><td>یکسان</td></tr><tr><td>11. حذف کار</td><td><code>story11_delete_task</code></td><td>انصراف، تأیید، حذف کار انجام‌شده، حذف دوباره</td><td>یکسان</td></tr><tr><td>12. کارهای عقب‌افتاده</td><td><code>story12_overdue</code></td><td>ترتیب تاریخ و شناسه، حذف کار انجام‌شده و مهلت امروز</td><td>یکسان</td></tr><tr><td>۴ تا ۱۲: مالکیت</td><td><code>story12_ownership</code></td><td>دسترسی به شناسه‌های کاربر دیگر</td><td>یکسان</td></tr></table>
+<p>علاوه بر این، <code>ServiceTest</code> رد مهمان، اتمیک بودن ویرایش، گزارش خطای نوشتن مخزن بدون تغییر داده و پنهان ماندن داده‌ی کاربر دیگر را بررسی می‌کند. تنها رفتار افزوده در نسخه‌ی نهایی، پیام خطای دسترسی به داده است که با مخزن حافظه‌ای رخ نمی‌دهد.</p>
+
+<h2>۸. مدیریت نسخه</h2>
+<p>شاخه‌ی <code>develop</code> از <code>main</code> ساخته شده و هر مرحله شاخه‌ی جداگانه دارد که با Pull Request در <code>develop</code> ادغام می‌شود و در پایان <code>develop</code> به <code>main</code> منتقل می‌شود. پیام‌ها در قالب <code>type: short summary</code> هستند.</p>
+<table><tr><th>شاخه</th><th>محتوا</th></tr><tr><td><code>feature/01-domain-design</code></td><td>داستان‌ها و مدل دامنه</td></tr><tr><td><code>feature/02-initial-implementation</code></td><td>نسخه‌ی اولیه</td></tr><tr><td><code>feature/03-layered-refactor</code></td><td>ثبت رفتار، بازطراحی و تست</td></tr><tr><td><code>feature/04-uml-diagrams</code></td><td>نمودارهای UML</td></tr><tr><td><code>feature/05-delivery</code></td><td>راهنمای اجرا و گزارش</td></tr></table>
+</body></html>
