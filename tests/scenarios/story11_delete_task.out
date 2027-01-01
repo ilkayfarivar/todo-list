@@ -1,0 +1,228 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> ali
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Home
+List created (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> A
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Task added (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> B
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Task added (ID 2)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 8
+Task ID:
+> 1
+Delete this task? (y/n):
+> n
+Deletion cancelled
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 5
+List ID:
+> 1
+#1 A | low | No deadline | pending
+#2 B | low | No deadline | pending
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 8
+Task ID:
+> 1
+Delete this task? (y/n):
+> y
+Task deleted
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 7
+Task ID:
+> 2
+New status (done/pending):
+> done
+Task status updated
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 8
+Task ID:
+> 2
+Delete this task? (y/n):
+> y
+Task deleted
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 5
+List ID:
+> 1
+This list has no tasks
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 8
+Task ID:
+> 2
+Item not found
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 0
+Goodbye

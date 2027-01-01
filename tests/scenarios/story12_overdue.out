@@ -1,0 +1,313 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> ali
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 9
+No overdue tasks
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Home
+List created (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Work
+List created (ID 2)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> Later
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-01-05
+Task added (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 2
+Title:
+> Earliest
+Priority (low/medium/high):
+> high
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-01-02
+Task added (ID 2)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 2
+Title:
+> Same day
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-01-05
+Task added (ID 3)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> No date
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Task added (ID 4)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> Done one
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-01-03
+Task added (ID 5)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 7
+Task ID:
+> 5
+New status (done/pending):
+> done
+Task status updated
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> Due today
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-01-10
+Task added (ID 6)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+[today is 2027-01-10]
+> 9
+[Work] #2 Earliest | high | 2027-01-02
+[Home] #1 Later | low | 2027-01-05
+[Work] #3 Same day | low | 2027-01-05
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 10
+Logged out
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> sara
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> sara
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 9
+No overdue tasks
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 0
+Goodbye

@@ -1,0 +1,29 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Alternative paths: add and edit tasks (US 7-9)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "US7: invalid title" as C1
+file "Title length error" as M1
+A --> C1 : (1) submits
+C1 --> S : to
+S --> M1 : (1') rejects with
+file "US7: invalid priority" as C2
+file "Priority error" as M2
+A --> C2 : (2) submits
+C2 --> S : to
+S --> M2 : (2') rejects with
+file "US7: bad or past date" as C3
+file "Date error" as M3
+A --> C3 : (3) submits
+C3 --> S : to
+S --> M3 : (3') rejects with
+file "US9: edit a done task" as C4
+file "Only pending tasks editable" as M4
+A --> C4 : (4) submits
+C4 --> S : to
+S --> M4 : (4') rejects with
+@enduml

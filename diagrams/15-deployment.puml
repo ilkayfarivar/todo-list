@@ -1,0 +1,17 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Deployment diagram
+node "User computer" <<device>> {
+  node "Terminal" {
+    actor User
+  }
+  node "Java Virtual Machine (JDK 17+)" <<execution environment>> {
+    artifact "todo app (compiled classes)" as jar
+    database "In-memory collections\n(lost on exit)" as mem
+  }
+}
+User --> jar : stdin / stdout
+jar --> mem : read / write
+@enduml
