@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="831px" preserveAspectRatio="none" style="width:775px;height:831px;" version="1.1" viewBox="0 0 775 831" width="775px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="381" x="200.5" y="16.708">Component diagram (layered architecture)</text><!--MD5=[d5ac3844f66b12d9e08170e47495e096]
+cluster app--><polygon fill="#FFFFFF" points="315,44.9531,350,44.9531,357,67.25,419,67.25,419,141.9531,315,141.9531,315,44.9531" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="315" x2="357" y1="67.25" y2="67.25"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="29" x="319" y="59.9482">app</text><!--MD5=[8c65402816666d44a92677d536c3ae53]
+cluster cli (presentation)--><polygon fill="#FFFFFF" points="89,190.9531,230,190.9531,237,213.25,313,213.25,313,287.9531,89,287.9531,89,190.9531" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="89" x2="237" y1="213.25" y2="213.25"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="135" x="93" y="205.9482">cli (presentation)</text><!--MD5=[421d1f4ac91af6c60431126eeb83d719]
+cluster service (application)--><polygon fill="#FFFFFF" points="227,320.9531,393,320.9531,400,343.25,403,343.25,403,417.9531,227,417.9531,227,320.9531" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="227" x2="400" y1="343.25" y2="343.25"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="160" x="231" y="335.9482">service (application)</text><!--MD5=[27f772719433d509ddbc20ff768eba08]
+cluster domain--><polygon fill="#FFFFFF" points="22,722.9531,85,722.9531,92,745.25,274,745.25,274,819.9531,22,819.9531,22,722.9531" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="92" y1="745.25" y2="745.25"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="57" x="26" y="737.9482">domain</text><!--MD5=[3e66d55df0b7dbf44167d5b308cd111f]
+cluster repository (interfaces)--><polygon fill="#FFFFFF" points="185,450.9531,370,450.9531,377,473.25,677,473.25,677,559.9531,185,559.9531,185,450.9531" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="185" x2="377" y1="473.25" y2="473.25"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="179" x="189" y="465.9482">repository (interfaces)</text><!--MD5=[fd6b19634685d929db88c21749083720]
+cluster repository.memory (data)--><polygon fill="#FFFFFF" points="316,592.9531,524,592.9531,531,615.25,546,615.25,546,689.9531,316,689.9531,316,592.9531" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="316" x2="531" y1="615.25" y2="615.25"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="202" x="320" y="607.9482">repository.memory (data)</text><!--MD5=[2456f3a6f5aa4d75f9c9b6fd42c52dfa]
+entity Main--><rect fill="#FEFECE" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="72" x="331" y="79.9531"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="383" y="84.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="381" y="86.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="381" y="90.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="32" x="346" y="112.9482">Main</text><!--MD5=[df6a39b053164d23cc3ecae9c3484a54]
+entity CLI--><rect fill="#FEFECE" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="192" x="105" y="225.9531"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="277" y="230.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="275" y="232.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="275" y="236.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="152" x="120" y="258.9482">Menu and Commands</text><!--MD5=[cd81128ed1873346d3678821c65bf0c5]
+entity SV--><rect fill="#FEFECE" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="98" x="266" y="355.9531"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="344" y="360.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="342" y="362.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="342" y="366.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="58" x="281" y="388.9482">Services</text><!--MD5=[9c7b37a068f1cdf47f6f3f682bb1812d]
+entity DM--><rect fill="#FEFECE" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="220" x="38" y="757.9531"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="238" y="762.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="236" y="764.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="236" y="768.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="180" x="53" y="790.9482">Entities and Value Objects</text><!--MD5=[131ef957277a2e64bc2c66aab59271f7]
+entity UserRepository--><ellipse cx="600" cy="514.9531" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="106" x="547" y="544.9482">UserRepository</text><!--MD5=[1be409168a42397805c4fbcb96954b73]
+entity TaskListRepository--><ellipse cx="431" cy="514.9531" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="366" y="544.9482">TaskListRepository</text><!--MD5=[4796114f7023b488b818675d85ea7191]
+entity TaskRepository--><ellipse cx="262" cy="514.9531" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="107" x="208.5" y="544.9482">TaskRepository</text><!--MD5=[5ceda9279414f57783e95166b8d927b7]
+entity MEM--><rect fill="#FEFECE" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="198" x="332" y="627.9531"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="510" y="632.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="508" y="634.9531"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="508" y="638.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="158" x="347" y="660.9482">InMemory Repositories</text><!--MD5=[0a6b8355399ab8fb10008b558ff12e0a]
+link Main to CLI--><path d="M333.18,126.1731 C319.68,135.5031 304.23,146.7731 291,157.9531 C267.31,177.9731 242.53,203.1031 224.99,221.7131 " fill="none" id="Main-&gt;CLI" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="221.14,225.8231,230.2136,221.9931,224.5597,222.1754,224.3773,216.5215,221.14,225.8231" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="48" x="292" y="171.02">creates</text><!--MD5=[b699ae612e00e638992e1d6890d9f278]
+link Main to SV--><path d="M362.74,126.3731 C353.27,176.2731 330.49,296.3531 320.2,350.5731 " fill="none" id="Main-&gt;SV" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="319.24,355.6031,324.8642,347.518,320.1821,350.6927,317.0075,346.0106,319.24,355.6031" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="48" x="352" y="253.52">creates</text><!--MD5=[a891013630e53ab24173b6e28ab6367c]
+link Main to MEM--><path d="M403.15,110.9231 C492.03,129.1031 714,181.1831 714,247.9531 C714,247.9531 714,247.9531 714,515.9531 C714,597.7331 616.26,629.6731 535.66,642.1131 " fill="none" id="Main-&gt;MEM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="530.38,642.9031,539.8745,645.5211,535.3245,642.16,538.6856,637.61,530.38,642.9031" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="48" x="715" y="383.52">creates</text><!--MD5=[1fe21a4e55db57d3948a9d01ec5a151a]
+link CLI to SV--><path d="M220.6,271.9531 C240.34,294.1231 270.79,328.3131 291.74,351.8331 " fill="none" id="CLI-&gt;SV" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="295.28,355.8031,292.3082,346.4133,291.9653,352.0598,286.3188,351.7169,295.28,355.8031" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d261a3db14f52e71e9c4ebcd73636beb]
+link SV to UserRepository--><path d="M364.3,388.5431 C407.86,397.5931 472.04,414.5431 522,442.9531 C549.65,458.6731 575.68,485.7431 589.57,501.5231 " fill="none" id="SV-&gt;UserRepository" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="593.15,505.6531,590.2919,496.2281,589.8808,501.87,584.2389,501.4588,593.15,505.6531" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[c5a36aa171e714ce292819bcc868328b]
+link SV to TaskListRepository--><path d="M334.16,402.0831 C358.87,430.6331 401.01,479.3031 420.52,501.8431 " fill="none" id="SV-&gt;TaskListRepository" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="423.89,505.7331,421.0319,496.3081,420.6208,501.95,414.9789,501.5388,423.89,505.7331" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[b9b7fca5d6ea21ea099a00891f265f24]
+link SV to TaskRepository--><path d="M306.25,402.0831 C295.1,430.2731 276.18,478.0931 267.13,500.9831 " fill="none" id="SV-&gt;TaskRepository" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="265.25,505.7331,272.2809,498.8363,267.0897,501.0839,264.8421,495.8927,265.25,505.7331" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[56d3c47ee1d379d7c698b1734f6f2678]
+reverse link UserRepository to MEM--><path d="M575.18,535.6331 C544.22,560.1831 491.43,602.0431 459.04,627.7231 " fill="none" id="UserRepository&lt;-MEM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="570.89,530.1031,590.91,523.1531,579.59,541.0731,570.89,530.1031" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f0832a1fda11c43e59e34383362e346d]
+reverse link TaskListRepository to MEM--><path d="M431,544.4531 C431,569.3431 431,604.9431 431,627.7531 " fill="none" id="TaskListRepository&lt;-MEM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="424,544.3331,431,524.3331,438,544.3331,424,544.3331" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[e0068b659f8abb55876b7eab4f1a35a8]
+reverse link TaskRepository to MEM--><path d="M286.82,535.6331 C317.78,560.1831 370.57,602.0431 402.96,627.7231 " fill="none" id="TaskRepository&lt;-MEM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="282.41,541.0731,271.09,523.1531,291.11,530.1031,282.41,541.0731" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[ebd8b7331ef0e8f1ab054424ed45bbb0]
+link SV to DM--><path d="M265.83,391.1431 C237.54,400.2431 203.94,416.1031 185,442.9531 C117.01,539.3131 132.78,691.2831 142.85,752.7731 " fill="none" id="SV-&gt;DM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="143.68,757.7431,146.1325,748.2045,142.8511,752.8123,138.2433,749.5308,143.68,757.7431" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3f4df63a004b36abfaf502e06fbfb20d]
+link CLI to DM--><path d="M157.63,272.0331 C121.87,293.6631 77,330.3031 77,377.9531 C77,377.9531 77,377.9531 77,651.9531 C77,691.1131 102.72,729.5031 123.2,753.8631 " fill="none" id="CLI-&gt;DM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="126.7,757.9531,123.9004,748.5105,123.4543,754.1498,117.8151,753.7037,126.7,757.9531" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f480c53230071a479d5b83f12d0597d1]
+link MEM to DM--><path d="M382.35,673.9531 C332.03,696.7131 253.67,732.1531 201.6,755.7131 " fill="none" id="MEM-&gt;DM" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="196.96,757.8031,206.8087,757.746,201.5172,755.746,203.5172,750.4545,196.96,757.8031" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[b4c3cda8381b1ca7f2cada504a26a037]
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Component diagram (layered architecture)
+skinparam componentStyle uml2
+package "app" {
+  [Main]
+}
+package "cli (presentation)" {
+  [Menu and Commands] as CLI
+}
+package "service (application)" {
+  [Services] as SV
+}
+package "domain" {
+  [Entities and Value Objects] as DM
+}
+package "repository (interfaces)" {
+  interface UserRepository
+  interface TaskListRepository
+  interface TaskRepository
+}
+package "repository.memory (data)" {
+  [InMemory Repositories] as MEM
+}
+Main ..> CLI : creates
+Main ..> SV : creates
+Main ..> MEM : creates
+CLI - -> SV
+SV - -> UserRepository
+SV - -> TaskListRepository
+SV - -> TaskRepository
+MEM .up.|> UserRepository
+MEM .up.|> TaskListRepository
+MEM .up.|> TaskRepository
+SV ..> DM
+CLI ..> DM
+MEM ..> DM
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:52:07 IRST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

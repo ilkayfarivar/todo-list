@@ -1,0 +1,42 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Object diagram: snapshot on 2027-01-10
+object "ali : User" as u {
+  id = 1
+  username = "ali"
+}
+object "home : TaskList" as h {
+  id = 1
+  ownerId = 1
+  name = "Home"
+}
+object "work : TaskList" as wk {
+  id = 2
+  ownerId = 1
+  name = "Work"
+}
+object "t1 : Task" as t1 {
+  id = 1
+  listId = 1
+  title = "Buy milk"
+  priority = LOW
+  deadline = 2027-01-05
+  status = PENDING
+}
+object "t2 : Task" as t2 {
+  id = 2
+  listId = 2
+  title = "Send report"
+  priority = HIGH
+  deadline = empty
+  status = DONE
+}
+object "session : Session" as s
+u -- h
+u -- wk
+h *-- t1
+wk *-- t2
+s --> u : currentUser
+@enduml

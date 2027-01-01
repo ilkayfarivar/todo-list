@@ -1,0 +1,25 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Activity diagram: edit task (US 9)
+start
+:Enter task ID;
+if (Logged in and task owned by user?) then (yes)
+  if (Task is pending?) then (yes)
+    :Enter new title, priority, deadline;
+    :Validate all new values;
+    if (All values valid?) then (yes)
+      :Save the updated task once;
+      :Show "Task updated";
+    else (no)
+      :Show validation error;
+    endif
+  else (no)
+    :Show "Only pending tasks can be edited";
+  endif
+else (no)
+  :Show "Item not found";
+endif
+stop
+@enduml
