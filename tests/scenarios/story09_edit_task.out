@@ -1,0 +1,279 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> ali
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Home
+List created (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> Old
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-03-01
+Task added (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 1
+New title (blank = keep):
+> New
+New priority (blank = keep):
+> wrong
+New deadline (YYYY-MM-DD, blank = keep, - = remove):
+> 
+Priority must be low, medium or high
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 1
+New title (blank = keep):
+> New
+New priority (blank = keep):
+> high
+New deadline (YYYY-MM-DD, blank = keep, - = remove):
+> 2020-01-01
+Deadline cannot be in the past
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 5
+List ID:
+> 1
+#1 Old | low | 2027-03-01 | pending
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 1
+New title (blank = keep):
+> 
+New priority (blank = keep):
+> 
+New deadline (YYYY-MM-DD, blank = keep, - = remove):
+> 
+Task updated
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 1
+New title (blank = keep):
+> New
+New priority (blank = keep):
+> high
+New deadline (YYYY-MM-DD, blank = keep, - = remove):
+> -
+Task updated
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 5
+List ID:
+> 1
+#1 New | high | No deadline | pending
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 1
+New title (blank = keep):
+>   
+New priority (blank = keep):
+> 
+New deadline (YYYY-MM-DD, blank = keep, - = remove):
+> 
+Task title must be 1 to 80 characters
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 7
+Task ID:
+> 1
+New status (done/pending):
+> done
+Task status updated
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 1
+Only pending tasks can be edited
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 6
+Task ID:
+> 9
+Item not found
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 0
+Goodbye

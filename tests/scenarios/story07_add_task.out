@@ -1,0 +1,297 @@
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 1
+Username:
+> ali
+Password:
+> password123
+Registration successful
+
+1) Register
+2) Log in
+0) Exit
+Choice:
+> 2
+Username:
+> ali
+Password:
+> password123
+Login successful
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 5
+Item not found
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 1
+List name:
+> Home
+List created (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+>   
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Task title must be 1 to 80 characters
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Task title must be 1 to 80 characters
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> T
+Priority (low/medium/high):
+> urgent
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Priority must be low, medium or high
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> T
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-02-30
+Invalid date: use YYYY-MM-DD
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> T
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> tomorrow
+Invalid date: use YYYY-MM-DD
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> T
+Priority (low/medium/high):
+> low
+Deadline (YYYY-MM-DD, blank = none):
+> 2026-12-31
+Deadline cannot be in the past
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Priority (low/medium/high):
+> HIGH
+Deadline (YYYY-MM-DD, blank = none):
+> 2027-01-01
+Task added (ID 1)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+>  Same 
+Priority (low/medium/high):
+> medium
+Deadline (YYYY-MM-DD, blank = none):
+> 
+Task added (ID 2)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 4
+List ID:
+> 1
+Title:
+> Same
+Priority (low/medium/high):
+> medium
+Deadline (YYYY-MM-DD, blank = none):
+> 2028-02-29
+Task added (ID 3)
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 5
+List ID:
+> 1
+#1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | high | 2027-01-01 | pending
+#2 Same | medium | No deadline | pending
+#3 Same | medium | 2028-02-29 | pending
+
+1) Create list
+2) View lists
+3) Delete list
+4) Add task
+5) View tasks of a list
+6) Edit task
+7) Change task status
+8) Delete task
+9) View overdue tasks
+10) Log out
+0) Exit
+Choice:
+> 0
+Goodbye
