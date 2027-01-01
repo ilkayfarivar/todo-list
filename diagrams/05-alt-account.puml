@@ -1,0 +1,29 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Alternative paths: account (US 1-3)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "US1: missing or taken username" as C1
+file "Username error" as M1
+A --> C1 : (1) submits
+C1 --> S : to
+S --> M1 : (1') rejects with
+file "US1: password under 8 characters" as C2
+file "Password too short" as M2
+A --> C2 : (2) submits
+C2 --> S : to
+S --> M2 : (2') rejects with
+file "US2: wrong credentials" as C3
+file "Invalid username or password" as M3
+A --> C3 : (3) submits
+C3 --> S : to
+S --> M3 : (3') rejects with
+file "US3: protected action after logout" as C4
+file "Please log in first" as M4
+A --> C4 : (4) submits
+C4 --> S : to
+S --> M4 : (4') rejects with
+@enduml

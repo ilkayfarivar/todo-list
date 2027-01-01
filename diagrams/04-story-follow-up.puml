@@ -1,0 +1,27 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Domain story: following up tasks (US 10-12)
+left to right direction
+actor "User" as A
+actor "To Do App" as S <<system>>
+file "Task as done or pending" as W1
+A --> W1 : (1) marks (US10)
+W1 --> S : in
+file "Task to delete" as W2
+A --> W2 : (2) selects (US11)
+W2 --> S : in
+file "Confirmation" as W3
+S --> W3 : (3) asks for (US11)
+W3 --> A : from
+file "Approval" as W4
+A --> W4 : (4) gives (US11)
+W4 --> S : to
+file "Overdue tasks" as W5
+A --> W5 : (5) requests (US12)
+W5 --> S : from
+file "Overdue tasks with list names" as W6
+S --> W6 : (6) shows oldest first (US12)
+W6 --> A : to
+@enduml

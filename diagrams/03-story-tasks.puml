@@ -1,0 +1,21 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Domain story: adding and editing tasks (US 7-9)
+left to right direction
+actor "User" as A
+actor "To Do App" as S <<system>>
+file "New task" as W1
+A --> W1 : (1) describes (US7)
+W1 --> S : and adds it to a list in
+file "Task list" as W2
+A --> W2 : (2) selects (US8)
+W2 --> S : and asks for its tasks from
+file "Tasks of the list" as W3
+S --> W3 : (3) shows (US8)
+W3 --> A : to
+file "Title, priority or deadline" as W4
+A --> W4 : (4) changes (US9)
+W4 --> S : of a pending task in
+@enduml

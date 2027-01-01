@@ -1,0 +1,24 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Domain story: task lists (US 4-6)
+left to right direction
+actor "User" as A
+actor "To Do App" as S <<system>>
+file "New list" as W1
+A --> W1 : (1) names (US4)
+W1 --> S : and creates it in
+file "List overview" as W2
+A --> W2 : (2) requests (US5)
+W2 --> S : from
+file "Lists with pending counts" as W3
+S --> W3 : (3) shows (US5)
+W3 --> A : to
+file "Empty list" as W4
+A --> W4 : (4) chooses (US6)
+W4 --> S : and deletes it in
+file "Deletion result" as W5
+S --> W5 : (5) confirms (US6)
+W5 --> A : to
+@enduml
