@@ -1,0 +1,24 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Domain story: account (US 1-3)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "Username and password" as W1
+A --> W1 : (1) enters (US1)
+W1 --> S : to register in
+file "Account" as W2
+S --> W2 : (2) creates (US1)
+W2 --> A : and shows it to
+file "Credentials" as W3
+A --> W3 : (3) enters (US2)
+W3 --> S : to log in to
+file "Session" as W4
+S --> W4 : (4) opens (US2)
+W4 --> A : for
+file "Logout" as W5
+A --> W5 : (5) requests (US3)
+W5 --> S : from
+@enduml

@@ -1,0 +1,29 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Alternative paths: lists (US 4-6)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "US4: name not 1-40 characters" as C1
+file "Name length error" as M1
+A --> C1 : (1) submits
+C1 --> S : to
+S --> M1 : (1') rejects with
+file "US4: duplicate list name" as C2
+file "Name already used" as M2
+A --> C2 : (2) submits
+C2 --> S : to
+S --> M2 : (2') rejects with
+file "US6: list that still has tasks" as C3
+file "Cannot delete list" as M3
+A --> C3 : (3) submits
+C3 --> S : to
+S --> M3 : (3') rejects with
+file "US4-12: unknown or foreign ID" as C4
+file "Item not found" as M4
+A --> C4 : (4) submits
+C4 --> S : to
+S --> M4 : (4') rejects with
+@enduml

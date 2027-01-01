@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="219px" preserveAspectRatio="none" style="width:972px;height:219px;" version="1.1" viewBox="0 0 972 219" width="972px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="348" x="310" y="16.708">Alternative paths: follow-up (US 10-12)</text><!--MD5=[770389ab9df153645bc6ef28055eb2b5]
+entity A--><ellipse cx="49.5" cy="88.4531" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M49.5,96.4531 L49.5,123.4531 M36.5,104.4531 L62.5,104.4531 M49.5,123.4531 L36.5,138.4531 M49.5,123.4531 L62.5,138.4531 " fill="none" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="6" y="153.9482">Guest / User</text><!--MD5=[8ad42e69c823d91e931492f14bc2a1bb]
+entity S--><ellipse cx="531.5" cy="96.25" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M531.5,104.25 L531.5,131.25 M518.5,112.25 L544.5,112.25 M531.5,131.25 L518.5,146.25 M531.5,131.25 L544.5,146.25 " fill="none" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="73" x="495" y="161.7451">To Do App</text><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="67" x="498" y="83.4482">«system»</text><!--MD5=[55b6f7fe569c88e778889e4a7d46dc6f]
+entity C1--><polygon fill="#FEFECE" points="228,28.9531,228,65.25,420,65.25,420,38.9531,410,28.9531,228,28.9531" style="stroke: #000000; stroke-width: 1.5;"/><path d="M410,28.9531 L410,38.9531 L420,38.9531 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="172" x="238" y="51.9482">US10: same status again</text><!--MD5=[9d3ca2edc78b2fd8c3bd75c02986111b]
+entity M1--><polygon fill="#FEFECE" points="727,28.9531,727,65.25,950,65.25,950,38.9531,940,28.9531,727,28.9531" style="stroke: #000000; stroke-width: 1.5;"/><path d="M940,28.9531 L940,38.9531 L950,38.9531 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="203" x="737" y="51.9482">Task is already done/pending</text><!--MD5=[2324993324a80522a7091d42b9118e29]
+entity C2--><polygon fill="#FEFECE" points="251,99.9531,251,136.25,397,136.25,397,109.9531,387,99.9531,251,99.9531" style="stroke: #000000; stroke-width: 1.5;"/><path d="M387,99.9531 L387,109.9531 L397,109.9531 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="126" x="261" y="122.9482">US11: answers no</text><!--MD5=[337636605fd75d21901d5b457bca3a06]
+entity M2--><polygon fill="#FEFECE" points="764.5,99.9531,764.5,136.25,912.5,136.25,912.5,109.9531,902.5,99.9531,764.5,99.9531" style="stroke: #000000; stroke-width: 1.5;"/><path d="M902.5,99.9531 L902.5,109.9531 L912.5,109.9531 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="128" x="774.5" y="122.9482">Deletion cancelled</text><!--MD5=[05d3c132bed6e058ad55d82af5f30f96]
+entity C3--><polygon fill="#FEFECE" points="234,170.9531,234,207.25,414,207.25,414,180.9531,404,170.9531,234,170.9531" style="stroke: #000000; stroke-width: 1.5;"/><path d="M404,170.9531 L404,180.9531 L414,180.9531 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="160" x="244" y="193.9482">US12: nothing overdue</text><!--MD5=[98e1022820387e41ed948aad0d0e2ebd]
+entity M3--><polygon fill="#FEFECE" points="768,170.9531,768,207.25,909,207.25,909,180.9531,899,170.9531,768,170.9531" style="stroke: #000000; stroke-width: 1.5;"/><path d="M899,170.9531 L899,180.9531 L909,180.9531 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="121" x="778" y="193.9482">No overdue tasks</text><!--MD5=[195eb9a5efc91a5a7483ffcaad8cf140]
+link A to C1--><path d="M93.2,102.3931 C102.93,99.0731 113.27,95.7431 123,92.9531 C157.77,82.9931 196.41,73.6931 230.38,66.1031 " fill="none" id="A-&gt;C1" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="235.36,65.0031,225.7066,63.0508,230.4791,66.0878,227.442,70.8602,235.36,65.0031" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="73" x="124" y="71.02">(1) submits</text><!--MD5=[b771910ebaf9dd7bf7b4346527bccb3b]
+link C1 to S--><path d="M382.08,65.0331 C407.55,73.2731 437.88,83.3231 465,92.9531 C473.07,95.8231 481.66,99.0031 489.87,102.1031 " fill="none" id="C1-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="494.92,104.0231,487.9415,97.0732,490.2496,102.2378,485.085,104.5459,494.92,104.0231" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="13" x="451" y="86.02">to</text><!--MD5=[955c61b0c158000f7f4bbc675f0935f6]
+link S to M1--><path d="M568.15,103.0531 C577.73,99.4031 588.17,95.7531 598,92.9531 C637.75,81.6431 682.01,72.2731 721.56,65.0031 " fill="none" id="S-&gt;M1" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="726.86,64.0331,717.2867,61.7199,721.9418,64.9338,718.7278,69.589,726.86,64.0331" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="599" y="66.02">(1') rejects with</text><!--MD5=[1f7ee31f9cb0b4a656673f1b1e0da407]
+link A to C2--><path d="M93.08,117.9531 C133.82,117.9531 196.21,117.9531 245.73,117.9531 " fill="none" id="A-&gt;C2" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="250.78,117.9531,241.78,113.9531,245.78,117.9531,241.78,121.9531,250.78,117.9531" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="73" x="124" y="114.02">(2) submits</text><!--MD5=[170c7db91675a0337e91d6d941bf8207]
+link C2 to S--><path d="M397.16,117.9531 C428.17,117.9531 463.27,117.9531 489.67,117.9531 " fill="none" id="C2-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="494.83,117.9531,485.83,113.9531,489.83,117.9531,485.83,121.9531,494.83,117.9531" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="13" x="451" y="114.02">to</text><!--MD5=[d3a2bfdd6724f426feba5f40886079cf]
+link S to M2--><path d="M568.08,117.9531 C614.7,117.9531 697.75,117.9531 759.35,117.9531 " fill="none" id="S-&gt;M2" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="764.5,117.9531,755.5,113.9531,759.5,117.9531,755.5,121.9531,764.5,117.9531" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="599" y="114.02">(2') rejects with</text><!--MD5=[4120d5adae0c3cd7f3f5012db2f26aec]
+link A to C3--><path d="M93.2,133.5131 C102.93,136.8331 113.27,140.1631 123,142.9531 C157.77,152.9131 196.41,162.2131 230.38,169.8031 " fill="none" id="A-&gt;C3" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="235.36,170.9031,227.442,165.046,230.4791,169.8185,225.7066,172.8555,235.36,170.9031" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="73" x="124" y="139.02">(3) submits</text><!--MD5=[8d3c3cc91cac0a5b2d3938459c15bf62]
+link C3 to S--><path d="M382.08,170.8731 C407.55,162.6331 437.88,152.5831 465,142.9531 C473.07,140.0831 481.66,136.9031 489.87,133.8031 " fill="none" id="C3-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="494.92,131.8831,485.085,131.3604,490.2496,133.6684,487.9415,138.833,494.92,131.8831" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="13" x="451" y="139.02">to</text><!--MD5=[d0e0a325d2c0ab0de423dfc7e12f4d88]
+link S to M3--><path d="M568.15,132.8531 C577.73,136.5031 588.17,140.1531 598,142.9531 C652.32,158.4031 715.06,170.2431 762.69,178.0431 " fill="none" id="S-&gt;M3" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="767.84,178.8731,759.5947,173.4866,762.9042,178.0743,758.3165,181.3838,767.84,178.8731" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="599" y="139.02">(3') rejects with</text><!--MD5=[24ae2302cc8cf85480efeef63d154dab]
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Alternative paths: follow-up (US 10-12)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "US10: same status again" as C1
+file "Task is already done/pending" as M1
+A - -> C1 : (1) submits
+C1 - -> S : to
+S - -> M1 : (1') rejects with
+file "US11: answers no" as C2
+file "Deletion cancelled" as M2
+A - -> C2 : (2) submits
+C2 - -> S : to
+S - -> M2 : (2') rejects with
+file "US12: nothing overdue" as C3
+file "No overdue tasks" as M3
+A - -> C3 : (3) submits
+C3 - -> S : to
+S - -> M3 : (3') rejects with
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:52:07 IRST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

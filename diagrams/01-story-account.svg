@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="308px" preserveAspectRatio="none" style="width:969px;height:308px;" version="1.1" viewBox="0 0 969 308" width="969px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="279" x="343" y="16.708">Domain story: account (US 1-3)</text><!--MD5=[770389ab9df153645bc6ef28055eb2b5]
+entity A--><ellipse cx="49.5" cy="125.0831" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M49.5,133.0831 L49.5,160.0831 M36.5,141.0831 L62.5,141.0831 M49.5,160.0831 L36.5,175.0831 M49.5,160.0831 L62.5,175.0831 " fill="none" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="6" y="190.5782">Guest / User</text><!--MD5=[8ad42e69c823d91e931492f14bc2a1bb]
+entity S--><ellipse cx="660.5" cy="132.88" fill="#FEFECE" rx="8" ry="8" style="stroke: #A80036; stroke-width: 1.5;"/><path d="M660.5,140.88 L660.5,167.88 M647.5,148.88 L673.5,148.88 M660.5,167.88 L647.5,182.88 M660.5,167.88 L673.5,182.88 " fill="none" style="stroke: #A80036; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="73" x="624" y="198.3751">To Do App</text><text fill="#000000" font-family="DejaVu Sans" font-size="14" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="67" x="627" y="120.0782">«system»</text><!--MD5=[67c94c000a737ec9846f961855f21942]
+entity W1--><polygon fill="#FEFECE" points="274,136.5831,274,172.88,466,172.88,466,146.5831,456,136.5831,274,136.5831" style="stroke: #000000; stroke-width: 1.5;"/><path d="M456,136.5831 L456,146.5831 L466,146.5831 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="172" x="284" y="159.5782">Username and password</text><!--MD5=[efc84f47f5bca58f364274a9dba027a7]
+entity W2--><polygon fill="#FEFECE" points="870,83.5831,870,119.88,947,119.88,947,93.5831,937,83.5831,870,83.5831" style="stroke: #000000; stroke-width: 1.5;"/><path d="M937,83.5831 L937,93.5831 L947,93.5831 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="57" x="880" y="106.5782">Account</text><!--MD5=[6ca56bf646632af4e95de8dc1bfb69f6]
+entity W3--><polygon fill="#FEFECE" points="321,207.5831,321,243.88,419,243.88,419,217.5831,409,207.5831,321,207.5831" style="stroke: #000000; stroke-width: 1.5;"/><path d="M409,207.5831 L409,217.5831 L419,217.5831 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="78" x="331" y="230.5782">Credentials</text><!--MD5=[4b335fea999035f614c524d4b6068a23]
+entity W4--><polygon fill="#FEFECE" points="871,189.5831,871,225.88,946,225.88,946,199.5831,936,189.5831,871,189.5831" style="stroke: #000000; stroke-width: 1.5;"/><path d="M936,189.5831 L936,199.5831 L946,199.5831 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="55" x="881" y="212.5782">Session</text><!--MD5=[f69fd33e54b0921855f82ffe5fda9d42]
+entity W5--><polygon fill="#FEFECE" points="336,65.5831,336,101.88,404,101.88,404,75.5831,394,65.5831,336,65.5831" style="stroke: #000000; stroke-width: 1.5;"/><path d="M394,65.5831 L394,75.5831 L404,75.5831 " fill="#FEFECE" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="48" x="346" y="88.5782">Logout</text><!--MD5=[e62b7d8ea2d240be1d82b8ba92021c59]
+link A to W1--><path d="M93.12,154.5831 C137.71,154.5831 209.31,154.5831 268.39,154.5831 " fill="none" id="A-&gt;W1" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="273.7,154.5831,264.7115,150.5574,268.7,154.5688,264.6886,158.5574,273.7,154.5831" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="104" x="131.5" y="150.65">(1) enters (US1)</text><!--MD5=[b3f7c2a081c9da79dd6060c20ee03cf6]
+link W1 to S--><path d="M466.27,154.5831 C517.94,154.5831 579.14,154.5831 618.6,154.5831 " fill="none" id="W1-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="623.78,154.5831,614.78,150.5831,618.78,154.5831,614.78,158.5831,623.78,154.5831" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="81" x="504.5" y="150.65">to register in</text><!--MD5=[eec4a715d1a5c7a96f44441376119c10]
+link S to W2--><path d="M697.01,146.9331 C741.43,137.3631 817.41,120.9931 864.91,110.7531 " fill="none" id="S-&gt;W2" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="869.99,109.6631,860.3476,107.6569,865.1031,110.7205,862.0395,115.476,869.99,109.6631" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="111" x="728" y="112.65">(2) creates (US1)</text><!--MD5=[c5c096e9fb179dd697fbe27c4ff67386]
+link W2 to A--><path d="M869.98,93.5831 C771.94,73.7331 500.02,25.3431 274,47.5831 C205.91,54.2731 182.86,44.4231 123,77.5831 C107.72,86.0431 93.78,98.8531 82.3,111.6131 " fill="none" id="W2-&gt;A" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="78.81,115.5631,87.7712,111.4769,82.1247,111.8198,81.7818,106.1733,78.81,115.5631" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="96" x="497" y="41.65">and shows it to</text><!--MD5=[8636156e31ee5656029de60aea6fb614]
+link A to W3--><path d="M93.12,170.4431 C102.85,173.7431 113.22,176.9931 123,179.5831 C188.59,196.9131 265.68,210.2131 315.84,217.9531 " fill="none" id="A-&gt;W3" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="320.92,218.7331,312.6294,213.4165,315.9776,217.9761,311.4181,221.3243,320.92,218.7331" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="104" x="131.5" y="175.65">(3) enters (US2)</text><!--MD5=[b7dc495f8f059e65c487c24958904a60]
+link W3 to S--><path d="M419.4,217.9131 C464.94,210.1631 534.8,196.8631 594,179.5831 C602.13,177.2031 610.67,174.2731 618.81,171.2731 " fill="none" id="W3-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="623.82,169.3931,613.988,168.8178,619.1401,171.1534,616.8045,176.3056,623.82,169.3931" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="68" x="511" y="175.65">to log in to</text><!--MD5=[5d14e92201f6959d5eefd15dc321413d]
+link S to W4--><path d="M697.01,162.2331 C741.68,171.8531 818.29,188.3531 865.73,198.5831 " fill="none" id="S-&gt;W4" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="870.8,199.6731,862.846,193.8651,865.9125,198.6187,861.1588,201.6851,870.8,199.6731" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="102" x="732.5" y="164.65">(4) opens (US2)</text><!--MD5=[4d2a25d16c48d118228ee30695daed4e]
+link W4 to A--><path d="M870.87,216.7731 C773.3,239.9531 499.24,296.5131 274,261.5831 C204.41,250.7831 184.95,247.0531 123,213.5831 C114.17,208.8031 105.37,202.8931 97.1,196.6731 " fill="none" id="W4-&gt;A" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="93.09,193.5931,97.8013,202.242,97.059,196.6341,102.6669,195.8917,93.09,193.5931" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="17" x="536.5" y="259.65">for</text><!--MD5=[8780b46ccb097d0d523e5e93d4595f2b]
+link A to W5--><path d="M93.12,138.7131 C102.85,135.4231 113.22,132.1631 123,129.5831 C195.34,110.4531 281.69,96.2431 330.45,88.9931 " fill="none" id="A-&gt;W5" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="335.63,88.2231,326.1429,85.5783,330.6834,88.9522,327.3095,93.4928,335.63,88.2231" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="119" x="124" y="98.65">(5) requests (US3)</text><!--MD5=[b8ac90be13d6eecbbf75229c6505f6db]
+link W5 to S--><path d="M404.28,88.7231 C448.23,95.8931 527.78,110.2531 594,129.5831 C602.13,131.9531 610.67,134.8831 618.81,137.8831 " fill="none" id="W5-&gt;S" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="623.82,139.7631,616.7975,132.8577,619.1384,138.0075,613.9885,140.3483,623.82,139.7631" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="30" x="530" y="101.65">from</text><!--MD5=[f73530374ac777a0b512727a6aa93b72]
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Domain story: account (US 1-3)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "Username and password" as W1
+A - -> W1 : (1) enters (US1)
+W1 - -> S : to register in
+file "Account" as W2
+S - -> W2 : (2) creates (US1)
+W2 - -> A : and shows it to
+file "Credentials" as W3
+A - -> W3 : (3) enters (US2)
+W3 - -> S : to log in to
+file "Session" as W4
+S - -> W4 : (4) opens (US2)
+W4 - -> A : for
+file "Logout" as W5
+A - -> W5 : (5) requests (US3)
+W5 - -> S : from
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:52:07 IRST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

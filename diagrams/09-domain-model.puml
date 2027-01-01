@@ -1,0 +1,70 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Domain model
+hide circle
+skinparam classAttributeIconSize 0
+class User <<entity>> {
+  -id: int
+  -username: Username
+  -passwordHash: PasswordHash
+}
+class TaskList <<entity>> {
+  -id: int
+  -ownerId: int
+  -name: ListName
+  +isOwnedBy(userId: int): boolean
+}
+class Task <<entity>> {
+  -id: int
+  -listId: int
+  -title: TaskTitle
+  -priority: Priority
+  -deadline: Optional<Deadline>
+  -status: TaskStatus
+  +isPending(): boolean
+  +isOverdue(today: LocalDate): boolean
+  +ensureEditable(): void
+  +edit(title: TaskTitle, priority: Priority, deadline: Optional<Deadline>): Task
+  +changeStatus(status: TaskStatus): Task
+}
+class Username <<value object>> {
+  -value: String
+}
+class PasswordHash <<value object>> {
+  -salt: byte[]
+  -hash: byte[]
+}
+class ListName <<value object>> {
+  -value: String
+}
+class TaskTitle <<value object>> {
+  -value: String
+}
+class Deadline <<value object>> {
+  -date: LocalDate
+  +{static} parseNew(raw: String, today: LocalDate): Deadline
+  +isBefore(day: LocalDate): boolean
+}
+enum Priority <<value object>> {
+  LOW
+  MEDIUM
+  HIGH
+  +{static} parse(raw: String): Priority
+}
+enum TaskStatus <<value object>> {
+  PENDING
+  DONE
+  +{static} parse(raw: String): TaskStatus
+}
+User "1" -- "0..*" TaskList : owns >
+TaskList "1" *-- "0..*" Task : contains >
+User *-- "1" Username
+User *-- "1" PasswordHash
+TaskList *-- "1" ListName
+Task *-- "1" TaskTitle
+Task *-- "0..1" Deadline
+Task --> "1" Priority
+Task --> "1" TaskStatus
+@enduml

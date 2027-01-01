@@ -1,0 +1,24 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Alternative paths: follow-up (US 10-12)
+left to right direction
+actor "Guest / User" as A
+actor "To Do App" as S <<system>>
+file "US10: same status again" as C1
+file "Task is already done/pending" as M1
+A --> C1 : (1) submits
+C1 --> S : to
+S --> M1 : (1') rejects with
+file "US11: answers no" as C2
+file "Deletion cancelled" as M2
+A --> C2 : (2) submits
+C2 --> S : to
+S --> M2 : (2') rejects with
+file "US12: nothing overdue" as C3
+file "No overdue tasks" as M3
+A --> C3 : (3) submits
+C3 --> S : to
+S --> M3 : (3') rejects with
+@enduml
