@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="478px" preserveAspectRatio="none" style="width:374px;height:478px;" version="1.1" viewBox="0 0 374 478" width="374px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="360" x="2" y="16.708">Object diagram: snapshot on 2027-01-10</text><rect fill="#FEFECE" height="49.25" style="stroke: #A80036; stroke-width: 1.5;" width="95" x="129" y="139.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="55" x="149" y="153.0918">ali : User</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="130" x2="223" y1="157.9219" y2="157.9219"/><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="28" x="135" y="171.2041">id = 1</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="83" x="135" y="182.8447">username = "ali"</text><rect fill="#FEFECE" height="60.8906" style="stroke: #A80036; stroke-width: 1.5;" width="111" x="50" y="249.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="97" x="57" y="263.0918">home : TaskList</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="51" x2="160" y1="267.9219" y2="267.9219"/><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="28" x="56" y="281.2041">id = 1</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="59" x="56" y="292.8447">ownerId = 1</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="82" x="56" y="304.4854">name = "Home"</text><rect fill="#FEFECE" height="60.8906" style="stroke: #A80036; stroke-width: 1.5;" width="105" x="198" y="249.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="91" x="205" y="263.0918">work : TaskList</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="199" x2="302" y1="267.9219" y2="267.9219"/><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="28" x="204" y="281.2041">id = 2</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="59" x="204" y="292.8447">ownerId = 1</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="76" x="204" y="304.4854">name = "Work"</text><rect fill="#FEFECE" height="95.8125" style="stroke: #A80036; stroke-width: 1.5;" width="122" x="41.5" y="371.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="75.5" y="385.0918">t1 : Task</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="42.5" x2="162.5" y1="389.9219" y2="389.9219"/><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="28" x="47.5" y="403.2041">id = 1</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="42" x="47.5" y="414.8447">listId = 1</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="83" x="47.5" y="426.4854">title = "Buy milk"</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="71" x="47.5" y="438.126">priority = LOW</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="110" x="47.5" y="449.7666">deadline = 2027-01-05</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="93" x="47.5" y="461.4072">status = PENDING</text><rect fill="#FEFECE" height="95.8125" style="stroke: #A80036; stroke-width: 1.5;" width="112" x="198.5" y="371.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="227.5" y="385.0918">t2 : Task</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="199.5" x2="309.5" y1="389.9219" y2="389.9219"/><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="28" x="204.5" y="403.2041">id = 2</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="42" x="204.5" y="414.8447">listId = 2</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="100" x="204.5" y="426.4854">title = "Send report"</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="75" x="204.5" y="438.126">priority = HIGH</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="86" x="204.5" y="449.7666">deadline = empty</text><text fill="#000000" font-family="DejaVu Sans" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="75" x="204.5" y="461.4072">status = DONE</text><rect fill="#FEFECE" height="33.9688" style="stroke: #A80036; stroke-width: 1.5;" width="123" x="115" y="28.9531"/><text fill="#000000" font-family="DejaVu Sans" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="109" x="122" y="42.0918">session : Session</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="116" x2="237" y1="46.9219" y2="46.9219"/><!--MD5=[469e06c00f2a7bf473f5dcb83e82380d]
+link u to h--><path d="M161.79,189.0731 C150.82,206.6831 135.77,230.8531 123.99,249.7731 " fill="none" id="u-h" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[7d778b87489fb50ca66de02163e7288b]
+link u to wk--><path d="M191.83,189.0731 C203.26,206.6831 218.95,230.8531 231.23,249.7731 " fill="none" id="u-wk" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[da5bfad3ca851b036b64978002a1467e]
+reverse link h to t1--><path d="M104.56,324.4731 C104.23,339.5231 103.86,356.5031 103.53,371.8731 " fill="none" id="h&lt;-t1" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="104.85,311.2931,100.719,317.2037,104.586,323.2902,108.7171,317.3797,104.85,311.2931" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[1a05b2f1892794c627dbb8db058c57d4]
+reverse link wk to t2--><path d="M251.75,324.4731 C252.19,339.5231 252.68,356.5031 253.13,371.8731 " fill="none" id="wk&lt;-t2" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="251.37,311.2931,247.5432,317.405,251.7131,323.2882,255.5399,317.1763,251.37,311.2931" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f7ac959458b02596d8dec769f76e38c2]
+link s to u--><path d="M176.5,63.1531 C176.5,81.5631 176.5,111.9631 176.5,134.4731 " fill="none" id="s-&gt;u" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="176.5,139.7331,180.5,130.7331,176.5,134.7331,172.5,130.7331,176.5,139.7331" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="76" x="177.5" y="106.02">currentUser</text><!--MD5=[2f2bb4fdb7bf59d408e208528d810b3a]
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Object diagram: snapshot on 2027-01-10
+object "ali : User" as u {
+  id = 1
+  username = "ali"
+}
+object "home : TaskList" as h {
+  id = 1
+  ownerId = 1
+  name = "Home"
+}
+object "work : TaskList" as wk {
+  id = 2
+  ownerId = 1
+  name = "Work"
+}
+object "t1 : Task" as t1 {
+  id = 1
+  listId = 1
+  title = "Buy milk"
+  priority = LOW
+  deadline = 2027-01-05
+  status = PENDING
+}
+object "t2 : Task" as t2 {
+  id = 2
+  listId = 2
+  title = "Send report"
+  priority = HIGH
+  deadline = empty
+  status = DONE
+}
+object "session : Session" as s
+u - - h
+u - - wk
+h *- - t1
+wk *- - t2
+s - -> u : currentUser
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:52:07 IRST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

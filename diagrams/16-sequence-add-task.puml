@@ -1,0 +1,29 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Sequence diagram: add task (US 7, successful path)
+actor User
+participant "AddTaskCommand" as C
+participant "TaskService" as S
+participant "AccessGuard" as G
+participant "TaskListRepository" as L
+participant "TaskRepository" as T
+User -> C : list ID
+C -> S : checkList(listId)
+S -> G : ownedList(listId)
+G -> L : findById(listId)
+L --> G : Optional<TaskList>
+G --> S : TaskList
+User -> C : title, priority, deadline
+C -> S : add(listId, title, priority, deadline)
+S -> G : ownedList(listId)
+G -> L : findById(listId)
+L --> G : Optional<TaskList>
+S -> S : validate values
+S -> T : nextId()
+T --> S : id
+S -> T : save(task)
+S --> C : id
+C --> User : "Task added (ID n)"
+@enduml

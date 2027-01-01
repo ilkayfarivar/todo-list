@@ -1,0 +1,296 @@
+@startuml
+title Class diagram (final code)
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+hide empty members
+skinparam classAttributeIconSize 0
+set namespaceSeparator none
+left to right direction
+skinparam nodesep 12
+skinparam ranksep 90
+package "cli" {
+class AddTaskCommand
+class ChangeStatusCommand
+interface Command {
++label(): String
++execute(io: ConsoleIO): void
+}
+class ConsoleIO {
+-in: BufferedReader
+-out: PrintStream
+-closed: boolean
++print(line: String): void
++ask(label: String): String
++askId(label: String): int
++isClosed(): boolean
+}
+class CreateListCommand
+class DeleteListCommand
+class DeleteTaskCommand
+class EditTaskCommand
+class LoginCommand
+class LogoutCommand
+class Menu {
+-io: ConsoleIO
+-auth: AuthService
+-guestCommands: List<Command>
+-userCommands: List<Command>
++run(): void
+-print(commands: List<Command>): void
+-execute(commands: List<Command>, choice: String): void
+}
+class RegisterCommand
+class TaskFormatter {
+~{static} format(task: Task): String
+}
+class ViewListsCommand
+class ViewOverdueCommand
+class ViewTasksCommand
+}
+package "service" {
+class AccessGuard {
+-lists: TaskListRepository
+-tasks: TaskRepository
+-session: Session
++ownedList(listId: int): TaskList
++ownedTask(taskId: int): Task
+-{static} notFound(): DomainException
+}
+class AuthService {
+-users: UserRepository
+-hasher: PasswordHasher
+-session: Session
++register(rawUsername: String, password: String): void
++login(rawUsername: String, password: String): void
++logout(): void
++isLoggedIn(): boolean
+}
+class ListSummary <<record>> {
+-id: int
+-name: String
+-pendingCount: long
+}
+class OverdueService {
+-lists: TaskListRepository
+-tasks: TaskRepository
+-session: Session
+-clock: Clock
++overdueTasks(): List<OverdueTask>
+}
+class OverdueTask <<record>> {
+-listName: String
+-task: Task
+}
+interface PasswordHasher {
++hash(password: String): PasswordHash
++matches(password: String, expected: PasswordHash): boolean
+}
+class Pbkdf2PasswordHasher {
+-random: SecureRandom
++hash(password: String): PasswordHash
++matches(password: String, expected: PasswordHash): boolean
+-{static} derive(password: String, salt: byte[]): byte[]
+}
+class Session {
+-currentUser: User
++isLoggedIn(): boolean
++requireUserId(): int
+~start(user: User): void
+~end(): void
+}
+class TaskListService {
+-lists: TaskListRepository
+-tasks: TaskRepository
+-guard: AccessGuard
+-session: Session
++create(rawName: String): int
++summaries(): List<ListSummary>
++delete(listId: int): void
+}
+class TaskService {
+-tasks: TaskRepository
+-guard: AccessGuard
+-clock: Clock
++checkList(listId: int): void
++checkTask(taskId: int): void
++checkEditable(taskId: int): void
++add(listId: int, title: String, priority: String, deadline: String): int
++tasksOf(listId: int): List<Task>
++edit(taskId: int, title: String, priority: String, deadline: String): void
++changeStatus(taskId: int, status: String): void
++delete(taskId: int): void
+-parseDeadline(raw: String): Optional<Deadline>
+}
+}
+package "repository" {
+class DataAccessException {
+}
+interface TaskListRepository {
++nextId(): int
++save(list: TaskList): void
++findById(id: int): Optional<TaskList>
++findByOwner(ownerId: int): List<TaskList>
++deleteById(id: int): void
+}
+interface TaskRepository {
++nextId(): int
++save(task: Task): void
++findById(id: int): Optional<Task>
++findByList(listId: int): List<Task>
++deleteById(id: int): void
+}
+interface UserRepository {
++nextId(): int
++save(user: User): void
++findByUsername(username: Username): Optional<User>
+}
+}
+package "repository.memory" {
+class InMemoryTaskListRepository {
+-lists: Map<Integer, TaskList>
+-lastId: int
++nextId(): int
++save(list: TaskList): void
++findById(id: int): Optional<TaskList>
++findByOwner(ownerId: int): List<TaskList>
++deleteById(id: int): void
+}
+class InMemoryTaskRepository {
+-tasks: Map<Integer, Task>
+-lastId: int
++nextId(): int
++save(task: Task): void
++findById(id: int): Optional<Task>
++findByList(listId: int): List<Task>
++deleteById(id: int): void
+}
+class InMemoryUserRepository {
+-users: Map<Integer, User>
+-lastId: int
++nextId(): int
++save(user: User): void
++findByUsername(username: Username): Optional<User>
+}
+}
+package "domain" {
+class Deadline <<record>> {
+-date: LocalDate
++{static} parseNew(raw: String, today: LocalDate): Deadline
++isBefore(day: LocalDate): boolean
+}
+class DomainException {
+}
+class ListName <<record>> {
+-value: String
+}
+class PasswordHash <<record>> {
+-salt: byte[]
+-hash: byte[]
++salt(): byte[]
++hash(): byte[]
+}
+enum Priority {
+LOW
+MEDIUM
+HIGH
++{static} parse(raw: String): Priority
++label(): String
+}
+class Task <<record>> {
+-id: int
+-listId: int
+-title: TaskTitle
+-priority: Priority
+-deadline: Optional<Deadline>
+-status: TaskStatus
++isPending(): boolean
++isOverdue(today: LocalDate): boolean
++ensureEditable(): void
++edit(newTitle: TaskTitle, newPriority: Priority, newDeadline: Optional<Deadline>): Task
++changeStatus(newStatus: TaskStatus): Task
+}
+class TaskList <<record>> {
+-id: int
+-ownerId: int
+-name: ListName
++isOwnedBy(userId: int): boolean
+}
+enum TaskStatus {
+PENDING
+DONE
++{static} parse(raw: String): TaskStatus
++label(): String
+}
+class TaskTitle <<record>> {
+-value: String
+}
+class TextRules {
+~{static} trimmedWithin(raw: String, max: int, errorMessage: String): String
+}
+class User <<record>> {
+-id: int
+-username: Username
+-passwordHash: PasswordHash
+}
+class Username <<record>> {
+-value: String
+}
+}
+AccessGuard --> Session
+AccessGuard --> TaskListRepository
+AccessGuard --> TaskRepository
+AddTaskCommand --> TaskService
+AuthService --> PasswordHasher
+AuthService --> Session
+AuthService --> UserRepository
+ChangeStatusCommand --> TaskService
+Command <|.. AddTaskCommand
+Command <|.. ChangeStatusCommand
+Command <|.. CreateListCommand
+Command <|.. DeleteListCommand
+Command <|.. DeleteTaskCommand
+Command <|.. EditTaskCommand
+Command <|.. LoginCommand
+Command <|.. LogoutCommand
+Command <|.. RegisterCommand
+Command <|.. ViewListsCommand
+Command <|.. ViewOverdueCommand
+Command <|.. ViewTasksCommand
+CreateListCommand --> TaskListService
+DeleteListCommand --> TaskListService
+DeleteTaskCommand --> TaskService
+EditTaskCommand --> TaskService
+ListSummary <.. TaskListService
+LoginCommand --> AuthService
+LogoutCommand --> AuthService
+Menu --> AuthService
+Menu --> Command
+Menu --> ConsoleIO
+OverdueService --> Session
+OverdueService --> TaskListRepository
+OverdueService --> TaskRepository
+OverdueTask --> Task
+OverdueTask <.. OverdueService
+PasswordHasher <|.. Pbkdf2PasswordHasher
+RegisterCommand --> AuthService
+Session --> User
+Task --> Deadline
+Task --> Priority
+Task --> TaskStatus
+Task --> TaskTitle
+TaskList --> ListName
+TaskListRepository <|.. InMemoryTaskListRepository
+TaskListService --> AccessGuard
+TaskListService --> Session
+TaskListService --> TaskListRepository
+TaskListService --> TaskRepository
+TaskRepository <|.. InMemoryTaskRepository
+TaskService --> AccessGuard
+TaskService --> TaskRepository
+User --> PasswordHash
+User --> Username
+UserRepository <|.. InMemoryUserRepository
+ViewListsCommand --> TaskListService
+ViewOverdueCommand --> OverdueService
+ViewTasksCommand --> TaskService
+@enduml

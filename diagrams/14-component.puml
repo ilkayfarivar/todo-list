@@ -1,0 +1,40 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Component diagram (layered architecture)
+skinparam componentStyle uml2
+package "app" {
+  [Main]
+}
+package "cli (presentation)" {
+  [Menu and Commands] as CLI
+}
+package "service (application)" {
+  [Services] as SV
+}
+package "domain" {
+  [Entities and Value Objects] as DM
+}
+package "repository (interfaces)" {
+  interface UserRepository
+  interface TaskListRepository
+  interface TaskRepository
+}
+package "repository.memory (data)" {
+  [InMemory Repositories] as MEM
+}
+Main ..> CLI : creates
+Main ..> SV : creates
+Main ..> MEM : creates
+CLI --> SV
+SV --> UserRepository
+SV --> TaskListRepository
+SV --> TaskRepository
+MEM .up.|> UserRepository
+MEM .up.|> TaskListRepository
+MEM .up.|> TaskRepository
+SV ..> DM
+CLI ..> DM
+MEM ..> DM
+@enduml

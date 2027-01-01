@@ -1,0 +1,20 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam backgroundColor white
+title Activity diagram: delete task (US 11)
+start
+:Enter task ID;
+if (Task exists and is owned by user?) then (yes)
+  :Ask "Delete this task? (y/n)";
+  if (Answer is y?) then (yes)
+    :Delete task from repository;
+    :Show "Task deleted";
+  else (no)
+    :Show "Deletion cancelled";
+  endif
+else (no)
+  :Show "Item not found";
+endif
+stop
+@enduml
